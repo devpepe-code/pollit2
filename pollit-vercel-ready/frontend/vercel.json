@@ -1,0 +1,25 @@
+{
+  "rewrites": [
+    {
+      "source": "/",
+      "destination": "/preview.html"
+    },
+    {
+      "source": "/preview.html",
+      "destination": "/preview.html"
+    },
+    {
+      "source": "/terms-of-use.html",
+      "destination": "/terms-of-use.html"
+    },
+    {
+      "source": "/favicon.svg",
+      "destination": "/favicon.svg"
+    },
+    {
+      "source": "/config.js",
+      "destination": "/config.js"
+    }
+  ]
+}
+
